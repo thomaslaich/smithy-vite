@@ -47,7 +47,7 @@
     "node": ">=20.19"
   },
   "devDependencies": {
-    "fflate": "^0.8.2"
+    "fflate": "^0.8.4"
   },
   "optionalDependencies": {
     "@smithy-vite/smithy-cli-darwin-arm64": "file:packages/smithy-cli-darwin-arm64",
